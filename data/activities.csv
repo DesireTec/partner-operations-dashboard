@@ -1,0 +1,25 @@
+activity_id,partner_id,activity_type,activity_date,status,owner
+A001,P001,Training,2025-02-05,Completed,Alice
+A002,P001,Deal Registration,2025-02-12,Completed,Alice
+A003,P002,Training,2025-03-01,Completed,Brian
+A004,P002,Deal Registration,2025-03-08,Completed,Brian
+A005,P003,Partner Meeting,2025-04-10,Completed,Chloe
+A006,P003,Enablement,2025-04-18,Completed,Chloe
+A007,P004,Deal Registration,2025-04-22,Completed,David
+A008,P005,Training,2025-05-10,Completed,Emma
+A009,P005,Partner Meeting,2025-05-19,Completed,Emma
+A010,P006,Partner Meeting,2025-05-22,Completed,Frank
+A011,P007,Deal Registration,2025-06-09,Completed,Grace
+A012,P007,Enablement,2025-06-15,Completed,Grace
+A013,P008,Partner Meeting,2025-06-20,Completed,Henry
+A014,P008,Deal Registration,2025-06-21,Completed,Henry
+A015,P009,Training,2025-07-10,Completed,Irene
+A016,P009,Partner Meeting,2025-07-16,Completed,Irene
+A017,P010,Partner Meeting,2025-07-25,Completed,Jack
+A018,P011,Training,2025-08-02,Completed,Karen
+A019,P011,Deal Registration,2025-08-05,Completed,Karen
+A020,P012,Partner Meeting,2025-08-15,Completed,Leo
+A021,P012,Deal Registration,2025-08-18,Completed,Leo
+A022,P001,Enablement,2025-08-20,Completed,Alice
+A023,P002,Partner Meeting,2025-08-21,Completed,Brian
+A024,P008,Enablement,2025-08-23,Completed,Henry
