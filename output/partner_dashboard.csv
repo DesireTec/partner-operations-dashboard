@@ -1,0 +1,13 @@
+partner_id,partner_name,partner_type,region,tier,status,onboarding_date,total_deals,pipeline_value,closed_won_revenue,partner_sourced_revenue,partner_influenced_revenue,total_activities,last_activity_date,health_score,health_category
+P001,Acme Cloud Solutions,Technology Partner,North America,Strategic,Active,2025-01-15,2,135000,85000,85000,0,3,2025-08-20,80,Healthy
+P002,FinServe Technologies,Solution Partner,Europe,Strategic,Active,2025-02-10,2,100000,120000,120000,0,3,2025-08-21,80,Healthy
+P003,Nova Startup Labs,Startup,North America,Growth,Active,2025-03-05,1,65000,0,0,0,2,2025-04-18,45,At Risk
+P004,EuroTech Systems,Technology Partner,Europe,Growth,Active,2025-03-18,1,0,95000,95000,0,1,2025-04-22,50,At Risk
+P005,Asia Dev Platform,Cloud Partner,Asia Pacific,Growth,Active,2025-04-02,1,55000,0,0,0,2,2025-05-19,45,At Risk
+P006,MarketPro Analytics,Solution Partner,North America,Standard,Inactive,2025-04-20,1,0,0,0,0,1,2025-05-22,10,At Risk
+P007,CodeBase Infrastructure,Technology Partner,Europe,Strategic,Active,2025-05-03,1,0,110000,0,110000,2,2025-06-15,55,At Risk
+P008,CloudScale Enterprise,Cloud Partner,North America,Strategic,Active,2025-05-15,2,0,375000,375000,0,3,2025-08-23,75,Needs Attention
+P009,BuildHub Platform,Startup,Europe,Growth,Active,2025-06-01,1,70000,0,0,0,2,2025-07-16,45,At Risk
+P010,TechCore Integration,Technology Partner,Asia Pacific,Standard,Inactive,2025-06-18,1,0,0,0,0,1,2025-07-25,10,At Risk
+P011,AppGrowth Platform,Startup,North America,Growth,Active,2025-07-05,1,90000,0,0,0,2,2025-08-05,50,At Risk
+P012,InfraCloud Enterprise,Cloud Partner,Europe,Strategic,Active,2025-07-20,1,0,150000,150000,0,2,2025-08-18,65,Needs Attention
