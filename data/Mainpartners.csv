@@ -1,0 +1,13 @@
+partner_id,partner_name,partner_type,region,tier,status,onboarding_date
+P001,CloudBridge,Technology,North America,Strategic,Active,2025-01-15
+P002,DataFlow,Technology,Europe,Strategic,Active,2025-02-10
+P003,LaunchWorks,Startup,North America,Growth,Active,2025-03-05
+P004,ScaleGrid,Solution,Europe,Growth,Active,2025-03-18
+P005,DevConnect,Technology,Asia Pacific,Standard,Active,2025-04-02
+P006,MarketPilot,Solution,North America,Standard,Inactive,2025-04-21
+P007,CodeSphere,Technology,Europe,Growth,Active,2025-05-11
+P008,CloudNova,Cloud,North America,Strategic,Active,2025-05-28
+P009,BuildStack,Startup,Asia Pacific,Standard,Active,2025-06-15
+P010,TechFoundry,Solution,Europe,Standard,Inactive,2025-07-03
+P011,AppForge,Startup,North America,Growth,Active,2025-07-19
+P012,InfraWorks,Cloud,Europe,Strategic,Active,2025-08-06
